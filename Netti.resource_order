@@ -16,6 +16,7 @@
     {"name":"(7) Header","order":11,"path":"folders/Netti/(System)/(7) Header.yy",},
     {"name":"Client","order":6,"path":"folders/Netti/Client.yy",},
     {"name":"Data","order":7,"path":"folders/Netti/Data.yy",},
+    {"name":"NIF","order":8,"path":"folders/Netti/NIF.yy",},
     {"name":"Server","order":2,"path":"folders/Netti/Server.yy",},
     {"name":"Supplementary","order":4,"path":"folders/Netti/Supplementary.yy",},
     {"name":"Test","order":2,"path":"folders/Test.yy",},
@@ -61,5 +62,6 @@
     {"name":"NettiServerGetClientByID","order":1,"path":"scripts/NettiServerGetClientByID/NettiServerGetClientByID.yy",},
     {"name":"NettiSetClientHandler","order":2,"path":"scripts/NettiSetClientHandler/NettiSetClientHandler.yy",},
     {"name":"NettiSetServerHandler","order":1,"path":"scripts/NettiSetServerHandler/NettiSetServerHandler.yy",},
+    {"name":"NIFWriteBuffer","order":1,"path":"scripts/NIFWriteBuffer/NIFWriteBuffer.yy",},
   ],
 }

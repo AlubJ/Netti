@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NIFWriteBuffer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NIFWriteBuffer",
+  "parent":{
+    "name":"NIF",
+    "path":"folders/Netti/NIF.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
