@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__NettiTypes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__NettiTypes",
+  "parent":{
+    "name":"(Config)",
+    "path":"folders/Netti/(Config).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiDataSend",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiDataSend",
+  "parent":{
+    "name":"Data",
+    "path":"folders/Netti/Data.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

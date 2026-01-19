@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiGenerateClientID",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiGenerateClientID",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Netti/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__NettiClientSendPing",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__NettiClientSendPing",
+  "parent":{
+    "name":"Client",
+    "path":"folders/Netti/(System)/Client.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

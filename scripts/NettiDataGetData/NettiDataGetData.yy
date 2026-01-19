@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiDataGetData",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiDataGetData",
+  "parent":{
+    "name":"Data",
+    "path":"folders/Netti/Data.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

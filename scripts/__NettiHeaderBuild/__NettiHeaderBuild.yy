@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__NettiHeaderBuild",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__NettiHeaderBuild",
+  "parent":{
+    "name":"Header",
+    "path":"folders/Netti/(System)/Header.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

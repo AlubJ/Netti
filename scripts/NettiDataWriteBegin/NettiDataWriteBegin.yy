@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiDataWriteBegin",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiDataWriteBegin",
+  "parent":{
+    "name":"Data",
+    "path":"folders/Netti/Data.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

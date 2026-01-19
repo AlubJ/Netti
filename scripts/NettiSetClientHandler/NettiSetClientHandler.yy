@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiSetClientHandler",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiSetClientHandler",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Netti/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
