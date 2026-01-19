@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__NettiAsyncClient",
   "parent":{
-    "name":"(4) Async",
-    "path":"folders/Netti/(System)/(4) Async.yy",
+    "name":"(3) Async",
+    "path":"folders/Netti/(System)/(3) Async.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

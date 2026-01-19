@@ -1,7 +1,7 @@
 // Feather disable all
 
 /// @ignore
-function __NettiClientGetFromID(_clientID)
+function __NettiClientGetByID(_clientID)
 {
 	var _clients = __NettiSystem().__clients;
 	var _clientNames = variable_struct_get_names(_clients);

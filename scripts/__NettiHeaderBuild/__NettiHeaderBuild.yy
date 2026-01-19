@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__NettiHeaderBuild",
   "parent":{
-    "name":"Header",
-    "path":"folders/Netti/(System)/Header.yy",
+    "name":"(7) Header",
+    "path":"folders/Netti/(System)/(7) Header.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

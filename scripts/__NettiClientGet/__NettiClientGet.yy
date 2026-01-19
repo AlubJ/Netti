@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__NettiClientGet",
   "parent":{
-    "name":"Client",
-    "path":"folders/Netti/(System)/Client.yy",
+    "name":"(5) Client",
+    "path":"folders/Netti/(System)/(5) Client.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

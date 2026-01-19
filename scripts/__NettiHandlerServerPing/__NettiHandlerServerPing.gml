@@ -8,6 +8,6 @@ function __NettiHandlerServerPing(_buffer)
 	var _serverTime = buffer_read(_buffer, buffer_f64);
 	
 	// Get client
-	var _client = __NettiClientGetFromID(_clientID);
+	var _client = __NettiClientGetByID(_clientID);
 	_client[$ "clientPing"] = current_time - _serverTime;
 }

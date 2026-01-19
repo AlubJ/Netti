@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__NettiServerSendPing",
   "parent":{
-    "name":"(5) Server",
-    "path":"folders/Netti/(System)/(5) Server.yy",
+    "name":"(4) Server",
+    "path":"folders/Netti/(System)/(4) Server.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

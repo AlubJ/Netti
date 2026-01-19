@@ -7,7 +7,7 @@ function __NettiHandlerServerPingRelay(_buffer)
 	var _clientID = buffer_read(_buffer, buffer_string);
 	var _serverTime = buffer_read(_buffer, buffer_f64);
 	
-	var _socket = __NettiClientGetFromID(_clientID)[$ "socketID"];
+	var _socket = __NettiClientGetByID(_clientID)[$ "socketID"];
 	
 	// Relay the server time back to the server
 	__NettiServerSendPingResponse(_socket, _serverTime);

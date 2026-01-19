@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"__NettiClientGetFromID",
+  "%Name":"NettiClientGetPing",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"__NettiClientGetFromID",
+  "name":"NettiClientGetPing",
   "parent":{
     "name":"Client",
-    "path":"folders/Netti/(System)/Client.yy",
+    "path":"folders/Netti/Client.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

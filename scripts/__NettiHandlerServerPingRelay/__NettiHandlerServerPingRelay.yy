@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__NettiHandlerServerPingRelay",
   "parent":{
-    "name":"Default Handlers",
-    "path":"folders/Netti/(System)/Default Handlers.yy",
+    "name":"Server",
+    "path":"folders/Netti/(System)/(6) Default Handlers/Server.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
