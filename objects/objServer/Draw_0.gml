@@ -1,1 +1,1 @@
-draw_text(16, 16, json_stringify(__NettiSystem().__clients));
+draw_text(16, 16, json_stringify(__NettiSystem().__clients, true));

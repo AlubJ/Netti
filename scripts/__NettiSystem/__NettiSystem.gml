@@ -57,6 +57,9 @@ function __NettiSystem()
 		NettiSetServerHandler(_NETTI_TYPE.PING_CLIENT, __NettiHandlerServerPingRelay);
 		NettiSetServerHandler(_NETTI_TYPE.PING_SERVER, __NettiHandlerServerPing);
 		
+		// Client Registration
+		NettiSetClientHandler(_NETTI_TYPE.REGISTER_CLIENT, __NettiHandlerClientRegisterClient);
+		
 		// Data handlers
 		NettiSetServerHandler(_NETTI_TYPE.CLIENT_DATA, __NettiHandlerServerClientData);
 		NettiSetClientHandler(_NETTI_TYPE.CLIENT_DATA, __NettiHandlerClientClientData);

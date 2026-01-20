@@ -4,7 +4,7 @@
 ///
 /// @param {Struct} struct The struct to broadcast. This struct will be encoded to NIF format.
 /// @param {Enum._NETTI_TYPE} type The type of data being broadcasted.
-/// @param {Bool} compressed Whether to compressed the data being sent.
+/// @param {Bool} [compressed] Whether to compressed the data being sent. (optional, default: false)
 
 function NettiServerBroadcast(_struct, _type, _compressed = false)
 {

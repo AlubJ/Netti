@@ -13,5 +13,8 @@ function __NettiHandlerServerClientData(_buffer)
 	__NettiStructPropagate(_struct, _client.clientData);
 	
 	// Remove the clientID
-	if (variable_struct_remove(_client.clientData, "clientID"));
+	variable_struct_remove(_client.clientData, "clientID");
+	
+	// Broadcast to all other clients
+	NettiServerBroadcast(_struct, _NETTI_TYPE.CLIENT_DATA, true);
 }

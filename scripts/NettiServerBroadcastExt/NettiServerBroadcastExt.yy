@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiServerBroadcastExt",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiServerBroadcastExt",
+  "parent":{
+    "name":"Server",
+    "path":"folders/Netti/Server.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

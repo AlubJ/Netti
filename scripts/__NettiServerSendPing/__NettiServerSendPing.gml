@@ -12,12 +12,7 @@ function __NettiServerSendPing()
 	buffer_write(_buffer, buffer_f64, current_time);
 	NettiDataWriteEnd(_buffer);
 	
-	var _i = 0;
-	repeat (array_length(_clientNames))
-	{
-		NettiDataSend(_clients[$ _clientNames[_i]].socketID, _buffer);
-		++_i;
-	}
+	NettiServerBroadcastBuffer(_buffer);
 	
 	buffer_delete(_buffer);
 }

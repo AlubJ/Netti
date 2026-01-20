@@ -15,7 +15,8 @@ function __NettiAsyncServer(_data)
 		// The webserver protocol automatically does a handshake but it can't hurt to do another handshake of our own
 		__NettiServerSendHandshake(_client);
 		
-		show_message("Handshake sent");
+		// Broadcast client
+		NettiServerBroadcast(_client, _NETTI_TYPE.REGISTER_CLIENT, true);
 	}
 	
 	if (_type == network_type_data)

@@ -49,6 +49,8 @@ function __NIFFromBufferValue(_buffer)
                 _struct[$ _name] = __NIFFromBufferValue(_buffer);
 				var _nextByte = buffer_peek(_buffer, buffer_tell(_buffer), buffer_u8);
             }
+			
+			buffer_read(_buffer, buffer_u8);
             
             return _struct;
         break;
@@ -62,6 +64,8 @@ function __NIFFromBufferValue(_buffer)
                 array_push(_array, __NIFFromBufferValue(_buffer));
 				var _nextByte = buffer_peek(_buffer, buffer_tell(_buffer), buffer_u8);
             }
+			
+			buffer_read(_buffer, buffer_u8);
             
             return _array;
         break;
