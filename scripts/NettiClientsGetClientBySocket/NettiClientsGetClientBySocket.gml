@@ -4,7 +4,7 @@
 ///
 /// @returns {Struct}
 
-function NettiServerGetClientBySocket(_socketID)
+function NettiClientsGetClientBySocket(_socketID)
 {
 	return __NettiClientGet(_socketID);
 }

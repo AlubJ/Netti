@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"NettiServerGetClientByID",
+  "%Name":"NettiServerBroadcastBuffer",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"NettiServerGetClientByID",
+  "name":"NettiServerBroadcastBuffer",
   "parent":{
     "name":"Server",
     "path":"folders/Netti/Server.yy",

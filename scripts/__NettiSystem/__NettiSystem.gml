@@ -59,6 +59,7 @@ function __NettiSystem()
 		
 		// Data handlers
 		NettiSetServerHandler(_NETTI_TYPE.CLIENT_DATA, __NettiHandlerServerClientData);
+		NettiSetClientHandler(_NETTI_TYPE.CLIENT_DATA, __NettiHandlerClientClientData);
 		
 		// Create worker
 		__NettiEnsureInstance();

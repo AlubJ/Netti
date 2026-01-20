@@ -10,7 +10,7 @@ if (NettiProcessIsClient() && NettiClientGetStatus() == _NETTI_STATUS.CONNECTED)
 }
 else if (NettiProcessIsServer())
 {
-	var _data = NettiServerGetClientBySocket(1);
+	var _data = NettiClientsGetClientBySocket(1);
 	if (variable_struct_exists(_data, "x"))
 	{
 		x = _data.x;

@@ -3,12 +3,15 @@
 /// @ignore
 function __NettiHandlerServerClientData(_buffer)
 {
-	// Get server time
+	// Deserialize buffer
 	var _struct = NIFReadBuffer(_buffer);
 	
 	// Get client
-	var _client = NettiServerGetClientByID(_struct[$ "clientID"]);
+	var _client = NettiClientsGetClientByID(_struct[$ "clientID"]);
 	
 	// Propagate
-	__NettiStructPropagate(_struct, _client);
+	__NettiStructPropagate(_struct, _client.clientData);
+	
+	// Remove the clientID
+	if (variable_struct_remove(_client.clientData, "clientID"));
 }

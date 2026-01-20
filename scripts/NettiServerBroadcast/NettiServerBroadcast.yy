@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"NettiServerGetClientBySocket",
+  "%Name":"NettiServerBroadcast",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"NettiServerGetClientBySocket",
+  "name":"NettiServerBroadcast",
   "parent":{
     "name":"Server",
     "path":"folders/Netti/Server.yy",

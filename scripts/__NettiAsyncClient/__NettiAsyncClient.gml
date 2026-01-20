@@ -14,8 +14,6 @@ function __NettiAsyncClient(_data)
 		}
 		else
 		{
-			__NettiSystem().__client.__status = _NETTI_STATUS.CONNECTED;
-	
 			time_source_start(__NettiSystem().__ping);
 		}
 	}
@@ -36,6 +34,9 @@ function __NettiAsyncClient(_data)
 				
 				// Get clientID
 				__NettiSystem().__client.__clientID = buffer_read(_dataBuffer, buffer_string);
+				
+				// Set client to connected
+				__NettiSystem().__client.__status = _NETTI_STATUS.CONNECTED;
 				
 				// Delete buffer
 				buffer_delete(_dataBuffer);

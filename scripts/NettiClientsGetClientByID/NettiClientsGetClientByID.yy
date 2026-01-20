@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiClientsGetClientByID",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiClientsGetClientByID",
+  "parent":{
+    "name":"Clients",
+    "path":"folders/Netti/Clients.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

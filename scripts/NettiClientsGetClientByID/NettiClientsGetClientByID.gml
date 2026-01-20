@@ -4,7 +4,7 @@
 ///
 /// @returns {Struct}
 
-function NettiServerGetClientByID(_clientID)
+function NettiClientsGetClientByID(_clientID)
 {
 	return __NettiClientGetByID(_clientID);
 }
