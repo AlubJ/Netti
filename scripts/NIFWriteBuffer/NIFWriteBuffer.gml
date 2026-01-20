@@ -6,7 +6,6 @@
 /// 
 /// @param {Id.Buffer} buffer Buffer to write data to
 /// @param {Any} struct/array The data to be encoded. Can contain structs, arrays, strings, and numbers.   N.B. Will not encode ds_list, ds_map etc.
-/// @param [alphabetizeStructs=false]  Whether to alphabetize struct variable names. Incurs a performance penalty is set to <true>
 
 /*
     0x00  -  terminator

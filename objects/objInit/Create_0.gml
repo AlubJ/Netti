@@ -30,3 +30,5 @@ switch(_id) {
         instance_destroy();
     break;
 }
+
+instance_create_depth(60, 60, 0, objPlayer);

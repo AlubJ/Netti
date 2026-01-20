@@ -3,7 +3,6 @@
 /// @ignore
 function __NettiClientSendPing()
 {
-	// Get client list
 	var _server = __NettiSystem().__client.__socket;
 	
 	var _buffer = buffer_create(1, buffer_grow, 1);

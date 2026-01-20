@@ -22,7 +22,7 @@
     0x0B  -  instance ID
 */
 
-function NIFReadBuffer(_buffer, _offset)
+function NIFReadBuffer(_buffer, _offset = 0)
 {
     var _oldOffset = buffer_tell(_buffer);
 	
@@ -40,8 +40,8 @@ function __NIFFromBufferValue(_buffer)
     switch(_datatype)
     {
         case 0x01: // struct
-			var _nextByte = 0xFF;
-            var _struct = {};
+			var _nextByte = buffer_peek(_buffer, buffer_tell(_buffer), buffer_u8);
+            var _struct = {  };
             
             while (_nextByte != 0x00)
             {
@@ -54,7 +54,7 @@ function __NIFFromBufferValue(_buffer)
         break;
         
         case 0x02: // array
-			var _nextByte = 0xFF;
+			var _nextByte = buffer_peek(_buffer, buffer_tell(_buffer), buffer_u8);;
             var _array = [  ];
             
             while (_nextByte != 0x00)
@@ -103,7 +103,7 @@ function __NIFFromBufferValue(_buffer)
         break;
         
         default:
-            show_error("SNAP:\nUnsupported datatype " + string(buffer_peek(_buffer, buffer_u8, buffer_tell(_buffer)-1)) + " (position = " + string(buffer_tell(_buffer) - 1) + ")\n ", false);
+            __NettiError("NIF: Unsupported datatype " + string(buffer_peek(_buffer, buffer_u8, buffer_tell(_buffer)-1)) + " (position = " + string(buffer_tell(_buffer) - 1) + ")");
         break;
     }
 }

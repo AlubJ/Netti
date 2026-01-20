@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"NettiProcessIsClient",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"NettiProcessIsClient",
+  "parent":{
+    "name":"Process",
+    "path":"folders/Netti/Process.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

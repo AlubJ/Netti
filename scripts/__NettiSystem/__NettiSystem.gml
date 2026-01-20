@@ -51,10 +51,14 @@ function __NettiSystem()
 		__clientHandlerFunctions = {  };
 		
 		// Add some handlers
+		// Ping handlers
 		NettiSetClientHandler(_NETTI_TYPE.PING_SERVER, __NettiHandlerClientPingRelay);
 		NettiSetClientHandler(_NETTI_TYPE.PING_CLIENT, __NettiHandlerClientPing);
 		NettiSetServerHandler(_NETTI_TYPE.PING_CLIENT, __NettiHandlerServerPingRelay);
 		NettiSetServerHandler(_NETTI_TYPE.PING_SERVER, __NettiHandlerServerPing);
+		
+		// Data handlers
+		NettiSetServerHandler(_NETTI_TYPE.CLIENT_DATA, __NettiHandlerServerClientData);
 		
 		// Create worker
 		__NettiEnsureInstance();
