@@ -32,3 +32,5 @@ switch(_id) {
 }
 
 instance_create_depth(60, 60, 0, objPlayer);
+
+show_debug_overlay(true);
